@@ -8,7 +8,7 @@ I design and ship production AI systems: governed agent platforms, document inte
 voice AI, and ML pipelines on AWS and Azure.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abhay263-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhay263/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-abby263.github.io-2f6f5e?style=for-the-badge)](https://abby263.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhayraj-ai.github.io-2f6f5e?style=for-the-badge)](https://abhayraj-ai.github.io)
 [![Designing ML Systems](https://img.shields.io/badge/Writing-Designing_ML_Systems-6f42c1?style=for-the-badge)](https://designing-ml-systems.vercel.app)
 [![Email](https://img.shields.io/badge/Email-raj.abhay6%40gmail.com-b45f3a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raj.abhay6@gmail.com)
 
@@ -29,13 +29,13 @@ voice AI, and ML pipelines on AWS and Azure.
 
 | Project | What it shows | Links |
 | --- | --- | --- |
-| **Designing ML Systems** | Build-first system design essays with companion code, from software foundations to ML, GenAI and agentic infrastructure. Includes a 72-stage AI system design framework. | [Site](https://designing-ml-systems.vercel.app) · [Code](https://github.com/Abby263/designing-ml-systems) |
-| **Product Dev Blueprint** | Turns a product idea into a traceable PRD, SOW, system design, estimates and coding-agent prompts. | [Demo](https://product-dev-blueprint.vercel.app) · [Code](https://github.com/Abby263/ai-product-blueprint-generator) |
-| **ML Interview Roadmap** | Study platform for ML, GenAI, LLMOps and system design, with a LangGraph AI tutor for chat and realtime voice. | [Demo](https://ml-interview-roadmap.vercel.app) · [Code](https://github.com/Abby263/ml-interview-roadmap) |
-| **Atlas** | LangGraph + DeepAgents editorial pipeline with grounded research, automated evaluation, skill memory and human approval gates. | [Demo](https://ai-agent-blog-generator-app.vercel.app) · [Code](https://github.com/Abby263/ai-long-form-writing-agent) |
-| **Voice Concierge Agent** | Natural-language requests become approved outbound calls, structured transcripts and decision-ready summaries. | [Demo](https://ai-calling-agent-snowy.vercel.app) · [Code](https://github.com/Abby263/ai-calling-agent) |
-| **FlowPost** | Social automation with LangGraph workflows for discovery, generation, scheduling and publishing. | [Demo](https://flowpost.vercel.app) · [Code](https://github.com/Abby263/ai-social-media-automation) |
-| **WhatsApp Invoice Assistant** | Receipts sent over WhatsApp are extracted, stored with pgvector search and reviewed in an operator UI. | [Demo](https://whatsapp-invoice-assistant.vercel.app) · [Code](https://github.com/Abby263/whatsapp-invoice-assistant) |
+| **Designing ML Systems** | Build-first system design essays with companion code, from software foundations to ML, GenAI and agentic infrastructure. Includes a 72-stage AI system design framework. | [Site](https://designing-ml-systems.vercel.app) · [Code](https://github.com/abhayraj-ai/designing-ml-systems) |
+| **Product Dev Blueprint** | Turns a product idea into a traceable PRD, SOW, system design, estimates and coding-agent prompts. | [Demo](https://product-dev-blueprint.vercel.app) · [Code](https://github.com/abhayraj-ai/ai-product-blueprint-generator) |
+| **ML Interview Roadmap** | Study platform for ML, GenAI, LLMOps and system design, with a LangGraph AI tutor for chat and realtime voice. | [Demo](https://ml-interview-roadmap.vercel.app) · [Code](https://github.com/abhayraj-ai/ml-interview-roadmap) |
+| **Atlas** | LangGraph + DeepAgents editorial pipeline with grounded research, automated evaluation, skill memory and human approval gates. | [Demo](https://ai-agent-blog-generator-app.vercel.app) · [Code](https://github.com/abhayraj-ai/ai-long-form-writing-agent) |
+| **Voice Concierge Agent** | Natural-language requests become approved outbound calls, structured transcripts and decision-ready summaries. | [Demo](https://ai-calling-agent-snowy.vercel.app) · [Code](https://github.com/abhayraj-ai/ai-calling-agent) |
+| **FlowPost** | Social automation with LangGraph workflows for discovery, generation, scheduling and publishing. | [Demo](https://flowpost.vercel.app) · [Code](https://github.com/abhayraj-ai/ai-social-media-automation) |
+| **WhatsApp Invoice Assistant** | Receipts sent over WhatsApp are extracted, stored with pgvector search and reviewed in an operator UI. | [Demo](https://whatsapp-invoice-assistant.vercel.app) · [Code](https://github.com/abhayraj-ai/whatsapp-invoice-assistant) |
 
 ## Technical stack
 
