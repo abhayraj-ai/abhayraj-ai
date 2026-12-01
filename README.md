@@ -8,7 +8,7 @@ I design and ship production AI systems: governed agent platforms, document inte
 voice AI, and ML pipelines on AWS and Azure.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abhay263-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhay263/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhayraj-ai.github.io-2f6f5e?style=for-the-badge)](https://abhayraj-ai.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhayraj--ai.github.io-2f6f5e?style=for-the-badge)](https://abhayraj-ai.github.io)
 [![Designing ML Systems](https://img.shields.io/badge/Writing-Designing_ML_Systems-6f42c1?style=for-the-badge)](https://designing-ml-systems.vercel.app)
 [![Email](https://img.shields.io/badge/Email-raj.abhay6%40gmail.com-b45f3a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raj.abhay6@gmail.com)
 
