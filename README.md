@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-abby263.github.io-2f6f5e?style=for-the-badge)](https://abby263.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Abby263-111111?style=for-the-badge&logo=github)](https://github.com/Abby263)
-[![Email](https://img.shields.io/badge/Email-abhayraj.mkp7%40gmail.com-b45f3a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhayraj.mkp7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-raj.abhay6%40gmail.com-b45f3a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raj.abhay6@gmail.com)
 
 </div>
 
@@ -49,4 +49,4 @@ Next.js apps    FastAPI APIs      Supabase       LangGraph workflows
 
 - Portfolio: [abby263.github.io](https://abby263.github.io)
 - GitHub: [github.com/Abby263](https://github.com/Abby263)
-- Email: [abhayraj.mkp7@gmail.com](mailto:abhayraj.mkp7@gmail.com)
+- Email: [raj.abhay6@gmail.com](mailto:raj.abhay6@gmail.com)
