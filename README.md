@@ -29,12 +29,12 @@ voice AI, and ML pipelines on AWS and Azure.
 
 | Project | What it shows | Links |
 | --- | --- | --- |
-| **Designing ML Systems** | Build-first system design essays with companion code, from software foundations to ML, GenAI and agentic infrastructure. Includes a 72-stage AI system design framework. | [Site](https://designing-ml-systems.vercel.app) · [Code](https://github.com/Abby263/ml-system-design-blog) |
-| **Product Dev Blueprint** | Turns a product idea into a traceable PRD, SOW, system design, estimates and coding-agent prompts. | [Demo](https://product-dev-blueprint.vercel.app) · [Code](https://github.com/Abby263/product-dev-blueprint) |
+| **Designing ML Systems** | Build-first system design essays with companion code, from software foundations to ML, GenAI and agentic infrastructure. Includes a 72-stage AI system design framework. | [Site](https://designing-ml-systems.vercel.app) · [Code](https://github.com/Abby263/designing-ml-systems) |
+| **Product Dev Blueprint** | Turns a product idea into a traceable PRD, SOW, system design, estimates and coding-agent prompts. | [Demo](https://product-dev-blueprint.vercel.app) · [Code](https://github.com/Abby263/ai-product-blueprint-generator) |
 | **ML Interview Roadmap** | Study platform for ML, GenAI, LLMOps and system design, with a LangGraph AI tutor for chat and realtime voice. | [Demo](https://ml-interview-roadmap.vercel.app) · [Code](https://github.com/Abby263/ml-interview-roadmap) |
-| **Atlas** | LangGraph + DeepAgents editorial pipeline with grounded research, automated evaluation, skill memory and human approval gates. | [Demo](https://ai-agent-blog-generator-app.vercel.app) · [Code](https://github.com/Abby263/ai-agent-blog-generator) |
+| **Atlas** | LangGraph + DeepAgents editorial pipeline with grounded research, automated evaluation, skill memory and human approval gates. | [Demo](https://ai-agent-blog-generator-app.vercel.app) · [Code](https://github.com/Abby263/ai-long-form-writing-agent) |
 | **Voice Concierge Agent** | Natural-language requests become approved outbound calls, structured transcripts and decision-ready summaries. | [Demo](https://ai-calling-agent-snowy.vercel.app) · [Code](https://github.com/Abby263/ai-calling-agent) |
-| **FlowPost** | Social automation with LangGraph workflows for discovery, generation, scheduling and publishing. | [Demo](https://flowpost.vercel.app) · [Code](https://github.com/Abby263/flowpost) |
+| **FlowPost** | Social automation with LangGraph workflows for discovery, generation, scheduling and publishing. | [Demo](https://flowpost.vercel.app) · [Code](https://github.com/Abby263/ai-social-media-automation) |
 | **WhatsApp Invoice Assistant** | Receipts sent over WhatsApp are extracted, stored with pgvector search and reviewed in an operator UI. | [Demo](https://whatsapp-invoice-assistant.vercel.app) · [Code](https://github.com/Abby263/whatsapp-invoice-assistant) |
 
 ## Technical stack
